@@ -1,0 +1,16 @@
+Cliente: Carlos Silva
+Telefone: 99999-1234
+Serviço: Corte Simples - R$25,00
+-----------------------------
+Cliente: Ana Beatriz
+Telefone: 88888-5678
+Serviço: Corte Degradê - R$35,00
+-----------------------------
+Cliente: Carlos Silva
+Telefone: 99999-1234
+Serviço: Corte Simples - R$25,00
+-----------------------------
+Cliente: Ana Beatriz
+Telefone: 88888-5678
+Serviço: Corte Degradê - R$35,00
+-----------------------------
